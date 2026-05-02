@@ -18,6 +18,11 @@ public class CollezioneCarte {
         collezioneCarte.add(new Servitori("Signor Rho", 10, "Il piu forte della sua epoca", 10, 10));
         collezioneCarte.add(new Servitori("Diego il rider", 8, "W Diego", 5, 8));
         collezioneCarte.add(new Magie("Pozione di cura", 5, "Cura 5", 5, "cura"));
+        collezioneCarte.add(new Servitori("Amleto", 5, "Essere o non essere", 5, 6));
+        collezioneCarte.add(new Servitori("Alice nel paese delle meraviglie", 3, "Fa brutte battute", 3,4 ));
+        collezioneCarte.add(new Servitori("Sherlock Holmes", 8, " odio Watson", 9, 5));
+        collezioneCarte.add(new Magie("Ruba anima", 8, "Rubi l'anima al bersaglio", 9, "attacco"));
+        collezioneCarte.add(new Magie("Ralsei", 4, "Cura 6", 6, "cura"));
         return collezioneCarte;
     }
 
